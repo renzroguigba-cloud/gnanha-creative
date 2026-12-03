@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Check, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import portrait from "@/assets/cadorelle.jpg.asset.json";
+import portrait from "@/assets/portrait-gnanha-cadorelle-waldelle.png.asset.json";
 import { FAQS, LINKS, MAIN_SERVICES, PRICING_NOTICE, PROJECTS, SERVICES, SITE, STATS } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { AnimatedHeading } from "./AnimatedHeading";
@@ -54,7 +54,7 @@ export function AboutSection() {
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal className="relative mx-auto w-full max-w-md">
           <div className="absolute -inset-4 rounded-[2.5rem] border border-primary/40" aria-hidden />
-          <img src={portrait.url} alt={`Portrait de ${SITE.fullName}, créatrice de sites web`} width={736} height={718} loading="lazy" className="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-[var(--shadow-soft)]" />
+          <img src={`https://gnanha-cadorelle.lovable.app${portrait.url}`} alt="Portrait de Gnanha Cadorelle Waldelle, créatrice de sites web à Bohicon" width={1086} height={1448} loading="lazy" decoding="async" className="relative aspect-[3/4] w-full rounded-[2rem] object-cover shadow-[var(--shadow-soft)]" />
           <div className="absolute -bottom-6 -right-2 border border-border bg-card px-6 py-4 sm:-right-8">
             <p className="font-display text-3xl text-gold">4 ans</p>
             <p className="text-xs text-muted-foreground">d'expertise web</p>

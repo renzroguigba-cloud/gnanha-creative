@@ -15,7 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { MessageCircle } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
-import { LINKS } from "@/lib/site";
+import { LINKS, PUBLIC_SITE_URL, SITE } from "@/lib/site";
 
 function NotFoundComponent() {
   return (
@@ -79,13 +79,32 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: "Gnanha W. Cadorelle — Création de sites web",
-  description: "Création de sites web premium, branding et UX/UI design.",
-  email: "waldellecadorelle@gmail.com",
-  telephone: "+2290142554156",
-  address: { "@type": "PostalAddress", addressLocality: "Bohicon", addressCountry: "BJ" },
-  areaServed: "Bénin",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${PUBLIC_SITE_URL}/#person`,
+      name: SITE.fullName,
+      givenName: "Gnanha Cadorelle",
+      familyName: "Waldelle",
+      jobTitle: "Créatrice de sites web et de portfolios",
+      url: PUBLIC_SITE_URL,
+      email: SITE.email,
+      telephone: SITE.phoneTel,
+      address: { "@type": "PostalAddress", addressLocality: "Bohicon", addressCountry: "BJ" },
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${PUBLIC_SITE_URL}/#service`,
+      name: `${SITE.fullName} — Création de sites web et portfolios`,
+      description: "Création de sites vitrines, portfolios professionnels et boutiques catalogue avec commande WhatsApp.",
+      founder: { "@id": `${PUBLIC_SITE_URL}/#person` },
+      url: PUBLIC_SITE_URL,
+      email: SITE.email,
+      telephone: SITE.phoneTel,
+      address: { "@type": "PostalAddress", addressLocality: "Bohicon", addressCountry: "BJ" },
+      areaServed: "Bénin",
+    },
+  ],
 };
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -93,11 +112,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Gnanha W. Cadorelle — Créatrice de sites web" },
-      { name: "description", content: "Création de sites web premium à Bohicon, Bénin." },
-      { name: "author", content: "Gnanha W. Cadorelle" },
+      { title: "Gnanha Cadorelle Waldelle — Créatrice de sites web et portfolios" },
+      { name: "description", content: "Gnanha Cadorelle Waldelle, créatrice de sites vitrines, portfolios professionnels et boutiques catalogue WhatsApp à Bohicon, Bénin." },
+      { name: "author", content: "Gnanha Cadorelle Waldelle" },
       { name: "theme-color", content: "#DCEBF7" },
-      { property: "og:site_name", content: "Cadorelle W." },
+      { property: "og:site_name", content: "Gnanha Cadorelle Waldelle" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "google-site-verification", content: "D-wpAyicTT5KuPIjqYlqVa6vL08IRYCcIcKca9o1K-g" },

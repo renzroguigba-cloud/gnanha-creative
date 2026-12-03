@@ -1,4 +1,9 @@
 # Requested updates
+- [x] Use the supplied professional portrait on À propos, keep the existing home portrait, and verify responsive rendering.
+- [x] Rename the official identity to Gnanha Cadorelle Waldelle, update metadata/structured data, and use absolute Vercel canonical and og:url values without changing robots.txt, sitemap.xml or the Search Console tag.
+- [x] Remove the ten example reviews, preserve the three authentic testimonial media items, and switch public email links to mailto with the requested subject and E-mail labels.
+- [x] Preserve and verify the real H.264/AAC testimonial videos with faststart, direct Lovable media URLs, metadata preload and fallback links.
+- [x] Update focused tests, run them, and verify mobile/tablet/desktop preview; direct Vercel-origin media playback passed in Chromium desktop/Android/iPhone emulation, but physical devices and the deployed new page await user-approved publication.
 - [x] Remove dark content backgrounds across all pages, keep a slimmer home stats band, display ten clearly identified sample comments in a carousel, and verify mobile/desktop media and navigation.
 - [x] Apply sky/night/copper visual overhaul, rebuild home in requested order, preserve all pages/content/media and verify at 375 px and desktop.
 - [x] Home: page keyword search, six-project horizontal carousel, refreshed three-service design; verify navigation and layout.

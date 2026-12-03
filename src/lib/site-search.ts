@@ -10,7 +10,7 @@ const aliases: Record<(typeof NAV)[number]["to"], string> = {
   "/a-propos": "a propos apropos cadorelle gnanha parcours mission valeurs bohicon benin creatrice",
   "/realisations": "realisation realisations projet projets portfolio portfolios travail travaux photographie coaching hotel video videaste",
   "/faq": "faq question questions reponse reponses delai delais paiement maintenance referencement",
-  "/contact": "contact contacter email gmail telephone message demande formulaire nom prenom",
+  "/contact": "contact contacter email e-mail telephone message demande formulaire nom prenom",
 };
 
 const content: Record<(typeof NAV)[number]["to"], string> = {

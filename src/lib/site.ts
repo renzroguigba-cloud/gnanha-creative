@@ -8,8 +8,9 @@ import julio from "@/assets/realisation-julio.jpg.asset.json";
 import andy from "@/assets/realisation-andy.jpg.asset.json";
 
 export const SITE = {
-  brand: "Cadorelle W.",
-  fullName: "Gnanha W. Cadorelle",
+  brand: "Gnanha Cadorelle Waldelle",
+  shortBrand: "Gnanha Cadorelle",
+  fullName: "Gnanha Cadorelle Waldelle",
   slogan: "Des sites web élégants qui font grandir votre marque.",
   city: "Bohicon, Bénin",
   email: "waldellecadorelle@gmail.com",
@@ -17,11 +18,13 @@ export const SITE = {
   phoneTel: "+2290142554156",
 };
 
+export const PUBLIC_SITE_URL = "https://gnanha-cadorelle.vercel.app";
+
 const waText = encodeURIComponent("Bonjour Cadorelle, je souhaite discuter d'un projet de site web.");
+const emailSubject = encodeURIComponent("Nouveau projet de site web");
 export const LINKS = {
   whatsapp: `https://wa.me/2290142554156?text=${waText}`,
-  gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${SITE.email}&su=${encodeURIComponent("Nouveau projet de site web")}`,
-  mailto: `mailto:${SITE.email}?subject=${encodeURIComponent("Nouveau projet de site web")}`,
+  email: `mailto:${SITE.email}?subject=${emailSubject}`,
   tel: `tel:${SITE.phoneTel}`,
 };
 
@@ -122,7 +125,8 @@ export const STATS = [
 
 
 export function pageHead(title: string, description: string, path: string) {
-  const full = `${title} | ${SITE.fullName}`;
+  const full = title.includes(SITE.fullName) ? title : `${title} | ${SITE.fullName}`;
+  const url = path === "/" ? PUBLIC_SITE_URL : `${PUBLIC_SITE_URL}${path}`;
   return {
     meta: [
       { title: full },
@@ -130,9 +134,9 @@ export function pageHead(title: string, description: string, path: string) {
       { property: "og:title", content: full },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: path },
+      { property: "og:url", content: url },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: path }],
+    links: [{ rel: "canonical", href: url }],
   };
 }

@@ -10,7 +10,7 @@ const approach = [
 ];
 
 export const Route = createFileRoute("/a-propos")({
-  head: () => pageHead("À propos de Gnanha W. Cadorelle", "Découvrez le parcours, la mission et les valeurs de Cadorelle, créatrice de sites web à Bohicon.", "/a-propos"),
+  head: () => pageHead("À propos de Gnanha Cadorelle Waldelle", "Découvrez le parcours et les valeurs de Gnanha Cadorelle Waldelle, créatrice de sites web et de portfolios professionnels à Bohicon, au Bénin.", "/a-propos"),
   component: () => (
     <>
       <PageHero eyebrow="À propos" title="Le web, avec élégance et exigence" desc="Une créatrice passionnée au service des marques qui veulent se démarquer." />

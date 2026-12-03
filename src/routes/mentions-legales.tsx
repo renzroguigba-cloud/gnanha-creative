@@ -3,7 +3,7 @@ import { pageHead, SITE } from "@/lib/site";
 import { PageHero } from "@/components/site/Sections";
 
 export const Route = createFileRoute("/mentions-legales")({
-  head: () => pageHead("Mentions légales & confidentialité", "Mentions légales et politique de confidentialité du site de Gnanha W. Cadorelle.", "/mentions-legales"),
+  head: () => pageHead("Mentions légales — Gnanha Cadorelle Waldelle", "Mentions légales et politique de confidentialité du site de Gnanha Cadorelle Waldelle, créatrice de sites web à Bohicon.", "/mentions-legales"),
   component: () => (
     <>
       <PageHero eyebrow="Légal" title="Mentions légales" desc="Informations légales et protection de vos données." />

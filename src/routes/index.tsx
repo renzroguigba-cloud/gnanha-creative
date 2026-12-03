@@ -9,7 +9,7 @@ import { HomeStats, HomeServices, HomeProcess, HomeCta } from "@/components/site
 import { TestimonialsSection } from "@/components/site/SocialTestimonials";
 
 export const Route = createFileRoute("/")({
-  head: () => pageHead("Créatrice de sites web à Bohicon, Bénin", "Découvrez Gnanha W. Cadorelle, ses sites vitrines, boutiques catalogue WhatsApp et portfolios, ainsi que les témoignages de ses clients.", "/"),
+  head: () => pageHead("Gnanha Cadorelle Waldelle — Créatrice de sites web et portfolios à Bohicon", "Découvrez Gnanha Cadorelle Waldelle, créatrice de sites vitrines, portfolios professionnels et boutiques catalogue WhatsApp à Bohicon, au Bénin.", "/"),
   component: Index,
 });
 function Index() {
@@ -22,7 +22,7 @@ function Index() {
           <p className="mt-8 max-w-xl">Je suis {SITE.fullName} : 4 ans d'expérience, 50+ projets livrés, 95 % de clients satisfaits.</p>
           <div className="mt-8 flex flex-wrap gap-4"><Button asChild className="btn-gold"><Link to="/contact">Démarrer un projet<ArrowRight /></Link></Button><Button asChild variant="outline" className="btn-outline-gold"><Link to="/realisations">Voir mes réalisations</Link></Button></div>
         </div>
-        <figure className="hero-portrait"><img src={portrait.url} alt="Gnanha W. Cadorelle, créatrice de sites web à Bohicon" fetchPriority="high" width={736} height={718} /></figure>
+        <figure className="hero-portrait"><img src={portrait.url} alt="Gnanha Cadorelle Waldelle, créatrice de sites web à Bohicon" fetchPriority="high" width={736} height={718} /></figure>
       </div>
     </section>
     <HomeStats /><HomePortfolio /><HomeServices /><HomeProcess /><TestimonialsSection /><HomeCta />

@@ -21,7 +21,7 @@ const included = [
 ];
 
 export const Route = createFileRoute("/services")({
-  head: () => pageHead("Services & tarifs de création de sites web", "Sites vitrines dès 180 €, portfolios dès 150 € et boutiques catalogues WhatsApp de 250 € à 2 000 € : demandez votre devis à Cadorelle.", "/services"),
+  head: () => pageHead("Services et tarifs de création de sites web", "Sites vitrines dès 180 €, portfolios dès 150 € et boutiques catalogues WhatsApp de 250 € à 2 000 € par Gnanha Cadorelle Waldelle.", "/services"),
   component: () => (
     <>
       <PageHero eyebrow="Services & tarifs" title="Des sites pensés pour votre activité" desc="Site vitrine, portfolio professionnel ou boutique catalogue avec commande par WhatsApp : découvrez mes services et les budgets adaptés à votre projet." />

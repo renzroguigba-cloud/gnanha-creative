@@ -3,10 +3,8 @@ import { CATALOGUE_SERVICE, MAIN_SERVICES, NAV, PRICING_NOTICE, PROJECTS, SERVIC
 import { WRITTEN_TESTIMONIALS } from "@/lib/testimonials";
 
 describe("Written testimonials", () => {
-  it("has ten placeholders with unique initials, flagged for replacement", () => {
-    expect(WRITTEN_TESTIMONIALS).toHaveLength(10);
-    expect(WRITTEN_TESTIMONIALS.every((t) => t.isPlaceholder)).toBe(true);
-    expect(new Set(WRITTEN_TESTIMONIALS.map((t) => t.name[0])).size).toBe(10);
+  it("stays empty and hidden until genuine written reviews are supplied", () => {
+    expect(WRITTEN_TESTIMONIALS).toEqual([]);
   });
 });
 

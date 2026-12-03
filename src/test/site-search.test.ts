@@ -8,7 +8,7 @@ describe("Home page keyword search", () => {
   it.each(["service", "services", "tarifs", "catalogue", "vitrine"])("finds services for %s", (query) => {
     expect(searchSite(query)[0]?.to).toBe("/services");
   });
-  it.each([["Accueil", "/"], ["À propos", "/a-propos"], ["FAQ", "/faq"], ["Contact", "/contact"], ["Gmail", "/contact"]])("finds the page for %s", (query, destination) => {
+  it.each([["Accueil", "/"], ["À propos", "/a-propos"], ["FAQ", "/faq"], ["Contact", "/contact"], ["E-mail", "/contact"]])("finds the page for %s", (query, destination) => {
     expect(searchSite(query)[0]?.to).toBe(destination);
   });
   it("does not redirect empty or unknown searches", () => {

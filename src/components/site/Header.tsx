@@ -8,9 +8,10 @@ import { cn } from "@/lib/utils";
 export function Logo() {
   return (
     <Link to="/" className="flex items-center gap-2.5" aria-label={`${SITE.brand} — accueil`}>
-      <span className="grid h-9 w-9 place-items-center rounded-full bg-primary font-display text-lg font-bold text-primary-foreground">C</span>
+      <span className="grid h-9 w-9 place-items-center rounded-full bg-primary font-display text-lg font-bold text-primary-foreground">G</span>
       <span className="font-display text-lg font-semibold tracking-wide">
-        Cadorelle<span> W.</span>
+        <span className="sm:hidden">{SITE.shortBrand}</span>
+        <span className="hidden sm:inline">{SITE.brand}</span>
       </span>
     </Link>
   );

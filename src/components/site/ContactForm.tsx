@@ -36,7 +36,7 @@ export function ContactSection() {
 
   const contacts = [
     { icon: MessageCircle, label: "WhatsApp", value: SITE.phoneDisplay, href: LINKS.whatsapp, ext: false },
-    { icon: Mail, label: "Gmail", value: SITE.email, href: LINKS.gmail, ext: false },
+    { icon: Mail, label: "E-mail", value: SITE.email, href: LINKS.email, ext: false },
     { icon: Phone, label: "Téléphone", value: SITE.phoneDisplay, href: LINKS.tel, ext: false },
     { icon: MapPin, label: "Adresse", value: SITE.city, href: undefined, ext: false },
   ];

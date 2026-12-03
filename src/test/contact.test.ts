@@ -21,7 +21,8 @@ describe("Contact destinations and services", () => {
   it("opens the owner's WhatsApp number", () => {
     expect(new URL(LINKS.whatsapp).pathname).toBe("/2290142554156");
   });
-  it("opens Gmail composition addressed to the owner", () => {
-    expect(new URL(LINKS.gmail).searchParams.get("to")).toBe("waldellecadorelle@gmail.com");
+  it("opens the default email app with the owner address and project subject", () => {
+    expect(LINKS.email.startsWith("mailto:waldellecadorelle@gmail.com?")).toBe(true);
+    expect(new URL(LINKS.email).searchParams.get("subject")).toBe("Nouveau projet de site web");
   });
 });
