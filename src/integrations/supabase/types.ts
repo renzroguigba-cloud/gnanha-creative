@@ -24,6 +24,7 @@ export type Database = {
           name: string
           project_type: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
