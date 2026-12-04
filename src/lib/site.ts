@@ -6,6 +6,7 @@ import warren from "@/assets/realisation-warren-accueil.jpg.asset.json";
 import paradise from "@/assets/realisation-paradise.jpg.asset.json";
 import julio from "@/assets/realisation-julio.jpg.asset.json";
 import andy from "@/assets/realisation-andy.jpg.asset.json";
+import { directMediaUrl } from "@/lib/media";
 
 export const SITE = {
   brand: "Gnanha Cadorelle Waldelle",
@@ -96,13 +97,13 @@ export const PRICING_NOTICE =
   "Les tarifs indiqués couvrent uniquement la création du site web ou du portfolio. Le nom de domaine et l'hébergement web ne sont pas inclus et restent à la charge du client. Ces frais peuvent être souscrits séparément auprès d'un fournisseur.";
 
 export const PROJECTS = [
-  { img: lumia.url, title: "LUMÎA Studio", category: "Photographie", desc: "Studio photo : mariages, portraits et photographie corporate.", url: "https://lumia-shooting-portfolio.vercel.app/" },
-  { img: sagesse.url, title: "MemeTon Sagesse", category: "Portfolio · Montage vidéo", desc: "Un portfolio consacré aux Reels, Shorts et TikToks.", url: "https://sagesse-memeton-psi.vercel.app/" },
-  { img: genie.url, title: "CoachVie", category: "Coaching", desc: "Une présence en ligne dédiée au coaching et au développement personnel.", url: "https://genie-s1m3.vercel.app/" },
-  { img: warren.url, title: "Warren Adjovi", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo professionnel.", url: "https://warren-adjovi-two.vercel.app/" },
-  { img: paradise.url, title: "Paradise Hotel Abomey", category: "Hôtellerie", desc: "Le site du Paradise Hotel, à Abomey au Bénin.", url: "https://paradise-abomey.lovable.app/" },
-  { img: julio.url, title: "do-REGO Julio", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo freelance spécialisé en contenu court et motion design.", url: "https://julio-reel.vercel.app/" },
-  { img: andy.url, title: "Andy do-REGO", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo freelance disponible en remote.", url: "https://andy-rego-showcase.vercel.app/" },
+  { img: directMediaUrl(lumia.url), title: "LUMÎA Studio", category: "Photographie", desc: "Studio photo : mariages, portraits et photographie corporate.", url: "https://lumia-shooting-portfolio.vercel.app/" },
+  { img: directMediaUrl(sagesse.url), title: "MemeTon Sagesse", category: "Portfolio · Montage vidéo", desc: "Un portfolio consacré aux Reels, Shorts et TikToks.", url: "https://sagesse-memeton-psi.vercel.app/" },
+  { img: directMediaUrl(genie.url), title: "CoachVie", category: "Coaching", desc: "Une présence en ligne dédiée au coaching et au développement personnel.", url: "https://genie-s1m3.vercel.app/" },
+  { img: directMediaUrl(warren.url), title: "Warren Adjovi", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo professionnel.", url: "https://warren-adjovi-two.vercel.app/" },
+  { img: directMediaUrl(paradise.url), title: "Paradise Hotel Abomey", category: "Hôtellerie", desc: "Le site du Paradise Hotel, à Abomey au Bénin.", url: "https://paradise-abomey.lovable.app/" },
+  { img: directMediaUrl(julio.url), title: "do-REGO Julio", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo freelance spécialisé en contenu court et motion design.", url: "https://julio-reel.vercel.app/" },
+  { img: directMediaUrl(andy.url), title: "Andy do-REGO", category: "Portfolio · Montage vidéo", desc: "Le portfolio d’un monteur vidéo freelance disponible en remote.", url: "https://andy-rego-showcase.vercel.app/" },
 ];
 
 

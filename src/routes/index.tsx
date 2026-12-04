@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import portrait from "@/assets/cadorelle.jpg.asset.json";
 import { pageHead, SITE } from "@/lib/site";
+import { directMediaUrl } from "@/lib/media";
 import { Button } from "@/components/ui/button";
 import { AnimatedHeading } from "@/components/site/AnimatedHeading";
 import { HomePortfolio } from "@/components/site/HomePortfolio";
@@ -22,7 +23,7 @@ function Index() {
           <p className="mt-8 max-w-xl">Je suis {SITE.fullName} : 4 ans d'expérience, 50+ projets livrés, 95 % de clients satisfaits.</p>
           <div className="mt-8 flex flex-wrap gap-4"><Button asChild className="btn-gold"><Link to="/contact">Démarrer un projet<ArrowRight /></Link></Button><Button asChild variant="outline" className="btn-outline-gold"><Link to="/realisations">Voir mes réalisations</Link></Button></div>
         </div>
-        <figure className="hero-portrait"><img src={portrait.url} alt="Gnanha Cadorelle Waldelle, créatrice de sites web à Bohicon" fetchPriority="high" width={736} height={718} /></figure>
+        <figure className="hero-portrait"><img src={directMediaUrl(portrait.url)} alt="Gnanha Cadorelle Waldelle, créatrice de sites web à Bohicon" fetchPriority="high" width={736} height={718} /></figure>
       </div>
     </section>
     <HomeStats /><HomePortfolio /><HomeServices /><HomeProcess /><TestimonialsSection /><HomeCta />

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { CATALOGUE_SERVICE, MAIN_SERVICES, NAV, PRICING_NOTICE, PROJECTS, SERVICES, STATS } from "@/lib/site";
 import { WRITTEN_TESTIMONIALS } from "@/lib/testimonials";
+import { LOVABLE_MEDIA_ORIGIN } from "@/lib/media";
 
 describe("Written testimonials", () => {
   it("stays empty and hidden until genuine written reviews are supplied", () => {
@@ -19,6 +20,11 @@ describe("Client-supplied portfolio", () => {
       "https://julio-reel.vercel.app/",
       "https://andy-rego-showcase.vercel.app/",
     ]);
+  });
+
+  it("loads all seven authentic previews directly from Lovable so Vercel does not return 404", () => {
+    expect(PROJECTS).toHaveLength(7);
+    expect(PROJECTS.every((project) => project.img.startsWith(`${LOVABLE_MEDIA_ORIGIN}/__l5e/assets-v1/`))).toBe(true);
   });
 });
 

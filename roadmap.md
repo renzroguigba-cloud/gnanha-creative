@@ -1,4 +1,5 @@
 # Requested updates
+- [x] Final media corrections: portraits, Warren's screenshot, video posters and all seven project previews load directly from Lovable; rendering, video playback/seeking and every project destination verified on mobile, tablet and desktop preview. Live Vercel update still awaits preview approval.
 - [x] Use the supplied professional portrait on À propos, keep the existing home portrait, and verify responsive rendering.
 - [x] Rename the official identity to Gnanha Cadorelle Waldelle, update metadata/structured data, and use absolute Vercel canonical and og:url values without changing robots.txt, sitemap.xml or the Search Console tag.
 - [x] Remove the ten example reviews, preserve the three authentic testimonial media items, and switch public email links to mailto with the requested subject and E-mail labels.

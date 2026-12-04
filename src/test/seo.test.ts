@@ -34,5 +34,6 @@ describe("Authentic testimonial video delivery", () => {
       `${LOVABLE_MEDIA_ORIGIN}/__l5e/assets-v1/1d9b1848-b40f-4e6e-8e9c-1ca4b821786c/temoignage-client-2.mp4`,
     ]);
     expect(TESTIMONIAL_VIDEOS.every((item) => item.compatible.startsWith(`${LOVABLE_MEDIA_ORIGIN}/__l5e/`))).toBe(true);
+    expect(TESTIMONIAL_VIDEOS.every((item) => item.poster.startsWith(`${LOVABLE_MEDIA_ORIGIN}/__l5e/`))).toBe(true);
   });
 });

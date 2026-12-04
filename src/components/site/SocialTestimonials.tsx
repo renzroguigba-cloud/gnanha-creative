@@ -3,7 +3,10 @@ import { ArrowLeft, ArrowRight, ExternalLink, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import screenshot from "@/assets/temoignage-warren.jpg.asset.json";
 import { TESTIMONIAL_VIDEOS, WRITTEN_TESTIMONIALS } from "@/lib/testimonials";
+import { directMediaUrl } from "@/lib/media";
 import { SectionHeading } from "./Reveal";
+
+const warrenScreenshotUrl = directMediaUrl(screenshot.url);
 
 export function TestimonialsSection() {
   const [mediaViewport, mediaCarousel] = useEmblaCarousel({ align: "start", loop: false });
@@ -23,8 +26,8 @@ export function TestimonialsSection() {
           <div className="-ml-6 flex touch-pan-y">
             <div className="testimonial-media-slide">
               <figure>
-                <a href={screenshot.url} target="_blank" rel="noopener noreferrer" aria-label="Voir le témoignage WhatsApp de Warren Adjovi en grand">
-                  <img src={screenshot.url} alt="Message WhatsApp de Warren Adjovi remerciant Gnanha Cadorelle Waldelle pour son portfolio professionnel, fluide et fidèle à son image." width={720} height={1179} loading="lazy" className="aspect-[9/16] w-full object-contain" />
+                <a href={warrenScreenshotUrl} target="_blank" rel="noopener noreferrer" aria-label="Voir le témoignage WhatsApp de Warren Adjovi en grand">
+                  <img src={warrenScreenshotUrl} alt="Message WhatsApp de Warren Adjovi remerciant Gnanha Cadorelle Waldelle pour son portfolio professionnel, fluide et fidèle à son image." width={720} height={1179} loading="lazy" decoding="async" className="aspect-[9/16] w-full object-contain" />
                 </a>
                 <figcaption className="border-t border-border py-5">
                   <p className="font-medium">Warren Adjovi</p>
