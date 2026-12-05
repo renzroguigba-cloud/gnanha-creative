@@ -1,4 +1,6 @@
 # Requested updates
+- [x] Link the owner's Google Search Console account and prepare its META verification tag, preserving the existing tag and the Vercel sitemap.
+- [ ] Verify the Vercel property, submit its sitemap, and inspect all seven URLs — BLOCKED until the new verification tag is deployed at the Vercel root URL.
 - [x] Final media corrections: portraits, Warren's screenshot, video posters and all seven project previews load directly from Lovable; rendering, video playback/seeking and every project destination verified on mobile, tablet and desktop preview. Live Vercel update still awaits preview approval.
 - [x] Use the supplied professional portrait on À propos, keep the existing home portrait, and verify responsive rendering.
 - [x] Rename the official identity to Gnanha Cadorelle Waldelle, update metadata/structured data, and use absolute Vercel canonical and og:url values without changing robots.txt, sitemap.xml or the Search Console tag.
