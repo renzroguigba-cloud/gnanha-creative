@@ -7,9 +7,9 @@ import { cn } from "@/lib/utils";
 
 export function Logo() {
   return (
-    <Link to="/" className="flex items-center gap-2.5" aria-label={`${SITE.brand} — accueil`}>
-      <span className="grid h-9 w-9 place-items-center rounded-full bg-primary font-display text-lg font-bold text-primary-foreground">G</span>
-      <span className="font-display text-lg font-semibold tracking-wide">
+    <Link to="/" className="site-logo flex items-center gap-3" aria-label={`${SITE.brand} — accueil`}>
+      <span className="logo-monogram" aria-hidden="true">G</span>
+      <span className="font-display text-lg font-medium">
         <span className="sm:hidden">{SITE.shortBrand}</span>
         <span className="hidden sm:inline">{SITE.brand}</span>
       </span>
@@ -29,7 +29,7 @@ export function Header() {
 
   return (
     <header className={cn("fixed inset-x-0 top-0 z-50 transition-all duration-300", scrolled || open ? "border-b border-border bg-background" : "bg-background")}>
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      <div className="header-inner mx-auto flex min-h-18 max-w-7xl items-center justify-between gap-4 px-5 py-4 lg:px-8">
         <Logo />
         <nav aria-label="Navigation principale" className="hidden lg:block">
           <ul className="flex items-center gap-4 xl:gap-6">
@@ -43,7 +43,7 @@ export function Header() {
           </ul>
         </nav>
         <div className="flex items-center gap-3">
-          <Link to="/contact" className="btn-gold hidden !px-5 !py-2.5 text-sm sm:inline-flex">Démarrer un projet</Link>
+          <Button asChild className="btn-gold hidden !px-5 !py-2.5 text-sm sm:inline-flex"><Link to="/contact">Démarrer un projet</Link></Button>
           <Button variant="outline" type="button" className="grid h-11 w-11 place-items-center rounded-full border border-border lg:hidden" aria-label={open ? "Fermer le menu" : "Ouvrir le menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </Button>
@@ -60,7 +60,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Link to="/contact" onClick={() => setOpen(false)} className="btn-gold mt-4 w-full">Démarrer un projet</Link>
+          <Button asChild className="btn-gold mt-4 w-full"><Link to="/contact" onClick={() => setOpen(false)}>Démarrer un projet</Link></Button>
         </nav>
       )}
     </header>

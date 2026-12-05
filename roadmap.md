@@ -1,4 +1,5 @@
 # Requested updates
+- [ ] Apply the supplied Home Interior visual reference: warm ivory/chocolate/taupe palette, editorial home composition and consistent interior pages; preserve all content and verify mobile/tablet/desktop.
 - [x] Link the owner's Google Search Console account and prepare its META verification tag, preserving the existing tag and the Vercel sitemap.
 - [ ] Verify the Vercel property, submit its sitemap, and inspect all seven URLs — BLOCKED until the new verification tag is deployed at the Vercel root URL.
 - [x] Final media corrections: portraits, Warren's screenshot, video posters and all seven project previews load directly from Lovable; rendering, video playback/seeking and every project destination verified on mobile, tablet and desktop preview. Live Vercel update still awaits preview approval.

@@ -115,7 +115,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Gnanha Cadorelle Waldelle — Créatrice de sites web et portfolios" },
       { name: "description", content: "Gnanha Cadorelle Waldelle, créatrice de sites vitrines, portfolios professionnels et boutiques catalogue WhatsApp à Bohicon, Bénin." },
       { name: "author", content: "Gnanha Cadorelle Waldelle" },
-      { name: "theme-color", content: "#DCEBF7" },
+      { name: "theme-color", content: "#F1EBE4" },
       { property: "og:site_name", content: "Gnanha Cadorelle Waldelle" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

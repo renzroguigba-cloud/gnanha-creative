@@ -31,7 +31,7 @@ export function HomeStats() {
 }
 
 export function HomeServices() {
-  return <section className="section-space"><div className="site-container"><SectionHeading eyebrow="Services & tarifs" title="Trois services, des budgets clairs" /><div className="mt-12 grid gap-5 lg:grid-cols-3">{MAIN_SERVICES.map((service, index) => <article key={service.title} className="home-service bg-card"><div className="flex items-center justify-between text-primary"><span className="text-lg">0{index + 1}</span><service.icon strokeWidth={1.5} className="h-6 w-6" /></div><h3 className="mt-8 text-2xl">{service.title}</h3><p className="mt-5 text-muted-foreground">{service.desc}</p><p className="service-price mt-8">{service.price}</p><Button asChild className="btn-gold mt-7 w-full"><Link to="/contact">{service.cta}<ArrowRight /></Link></Button></article>)}</div></div></section>;
+  return <section className="section-space home-services"><div className="site-container"><SectionHeading eyebrow="Services & tarifs" title="Trois services, des budgets clairs" /><div className="mt-12 grid gap-5 lg:grid-cols-3">{MAIN_SERVICES.map((service, index) => <article key={service.title} className="home-service"><div className="service-index flex items-center justify-between"><span>0{index + 1}</span><service.icon strokeWidth={1.5} className="h-7 w-7" /></div><h3 className="mt-6 text-2xl">{service.title}</h3><p className="mt-5 text-muted-foreground">{service.desc}</p><p className="service-price mt-8">{service.price}</p><Button asChild className="btn-gold mt-7 w-full"><Link to="/contact">{service.cta}<ArrowRight /></Link></Button></article>)}</div></div></section>;
 }
 
 export function HomeProcess() {
@@ -40,5 +40,5 @@ export function HomeProcess() {
 }
 
 export function HomeCta() {
-  return <section className="section-space pt-0"><div className="site-container"><div className="home-cta bg-card"><p className="eyebrow">Parlons de votre projet</p><AnimatedHeading className="mt-5">Vous avez une idée ? Je vous écoute.</AnimatedHeading><Button asChild className="btn-gold mt-8"><a href={LINKS.whatsapp}><MessageCircle />Écrire sur WhatsApp</a></Button></div></div></section>;
+  return <section className="home-cta-section"><div className="site-container home-cta"><div><p className="eyebrow">Parlons de votre projet</p><AnimatedHeading className="mt-5">Vous avez une idée ? Je vous écoute.</AnimatedHeading></div><Button asChild className="btn-gold"><a href={LINKS.whatsapp}><MessageCircle />Écrire sur WhatsApp</a></Button></div></section>;
 }
