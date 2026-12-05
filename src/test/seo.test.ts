@@ -1,6 +1,20 @@
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
 import { pageHead, PUBLIC_SITE_URL, SITE } from "@/lib/site";
 import { LOVABLE_MEDIA_ORIGIN, TESTIMONIAL_VIDEOS } from "@/lib/testimonials";
+
+describe("Crawler discovery", () => {
+  it("references the Vercel sitemap while preserving all crawler permissions", () => {
+    const robots = readFileSync("public/robots.txt", "utf8");
+    expect(robots.match(/^Sitemap: .+$/gm)).toEqual([
+      "Sitemap: https://gnanha-cadorelle.vercel.app/sitemap.xml",
+    ]);
+    expect(robots.match(/^Disallow:\s*\/$/gm)).toBeNull();
+    for (const crawler of ["Googlebot", "Bingbot", "Twitterbot", "facebookexternalhit", "*"]) {
+      expect(robots).toContain(`User-agent: ${crawler}\nAllow: /`);
+    }
+  });
+});
 
 describe("Official identity and search metadata", () => {
   it("uses the official full name", () => {
