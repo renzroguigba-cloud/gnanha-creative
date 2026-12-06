@@ -3,6 +3,7 @@ import { Check, MessageSquare, PencilRuler, Rocket, SearchCheck } from "lucide-r
 import { pageHead } from "@/lib/site";
 import { CtaSection, PageHero, ServicesPricingSection } from "@/components/site/Sections";
 import { Reveal, SectionHeading } from "@/components/site/Reveal";
+import { ProjectRecommendation } from "@/components/site/ProjectRecommendation";
 
 const steps = [
   { icon: MessageSquare, title: "Écoute & cadrage", desc: "On discute de votre activité, vos objectifs et vos clients pour définir exactement ce dont vous avez besoin." },
@@ -26,6 +27,7 @@ export const Route = createFileRoute("/services")({
     <>
       <PageHero eyebrow="Services & tarifs" title="Des sites pensés pour votre activité" desc="Site vitrine, portfolio professionnel ou boutique catalogue avec commande par WhatsApp : découvrez mes services et les budgets adaptés à votre projet." />
       <ServicesPricingSection />
+      <ProjectRecommendation />
       <section className="bg-surface py-20 md:py-28" aria-labelledby="process-title">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <SectionHeading eyebrow="Méthode" title="Comment se déroule votre projet" desc="Un processus simple et transparent, du premier échange à la mise en ligne." />

@@ -21,3 +21,4 @@
 - Centralize the visual theme in global CSS and use shared animated headings and one-shot counters with reduced-motion support for consistency across pages.
 - Compose the home portrait as edge-to-edge media behind a CSS curved editorial panel, with a stacked curved layout on small screens; keep imagery authentic and theme values in global tokens.
 - Keep example comments explicitly marked in shared data and displayed separately from authentic testimonial media; use manual Embla controls for both rails to prevent invented endorsements and autoplay.
+- Keep project recommendations in a server function using the AI Gateway SDK; validate structured service indices and render prices/conditions from shared service data to prevent invented offers.
